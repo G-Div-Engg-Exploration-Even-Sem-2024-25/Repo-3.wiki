@@ -4,7 +4,7 @@ Name | Roll No. | USN NO. | E-Mail
 Swati | 765| 01FE24BME072 | 01fe24bme072@kletech.ac.in
 Sakshi | 767| 01FE24BME081 | 01fe24bme081@kletech.ac.in
 shadab | 717 | 01FE24BME010 | 01fe24bme010@kletech.ac.in
-khunal| 770| 01FE23BME039 | 01fe23bme039@kletech.ac.in
+kunal| 770| 01FE23BME039 | 01fe23bme039@kletech.ac.in
 krishna | 734 | 01FE24BME035 | 01fe24bme035@kletech.ac.in
 
 </html>Name	Roll No.	USN NO.	E-Mail
