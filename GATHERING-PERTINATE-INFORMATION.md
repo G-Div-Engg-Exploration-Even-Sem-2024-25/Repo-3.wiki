@@ -8,8 +8,7 @@ The core purpose of a study table extends beyond simply offering a surface; it a
  * To Enhance Focus and Concentration: By providing a clutter-free and designated area, a study table allows individuals to immerse themselves fully in their studies or work. This reduces external interruptions and internal mental "noise" associated with a multi-purpose space, leading to deeper engagement with the material and improved retention.
  * To Promote Good Posture and Ergonomics: A well-designed study table, often paired with an ergonomic chair, is crucial for maintaining proper body alignment. It supports a healthy posture, minimizing strain on the back, neck, and wrists during long hours of sitting. This ergonomic support prevents discomfort, fatigue, and potential long-term health issues, allowing for more sustained and comfortable work sessions.
 
-<html>
-<body>
+
 SL NO | NAME | REFERENCE LINK | COMPONENTS 
 -- | -- | -- | --
 01. | Swati |https://youtube.com/shorts/wpJY2Zg6p54?si=ej_iKS-1js6TfI1z | weight
@@ -18,8 +17,8 @@ SL NO | NAME | REFERENCE LINK | COMPONENTS
 04. | Kunal | https://youtube.com/shorts/hBkEP5K8a_A?si=LGtHpXn9aK9KsT9F | 
 05. | Krishna | https://youtube.com/shorts/r41d-sTxHOk?si=i0xxh1ta25WtLX7w | 
 
-</body>
-</html>
+
+
 
 
 
