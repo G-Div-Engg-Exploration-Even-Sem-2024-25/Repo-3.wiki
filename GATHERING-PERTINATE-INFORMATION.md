@@ -9,13 +9,13 @@ The core purpose of a study table extends beyond simply offering a surface; it a
  * To Promote Good Posture and Ergonomics: A well-designed study table, often paired with an ergonomic chair, is crucial for maintaining proper body alignment. It supports a healthy posture, minimizing strain on the back, neck, and wrists during long hours of sitting. This ergonomic support prevents discomfort, fatigue, and potential long-term health issues, allowing for more sustained and comfortable work sessions.
 
 
-SL NO | NAME | REFERENCE LINK | COMPONENTS 
--- | -- | -- | --
-01. | Swati |https://youtube.com/shorts/wpJY2Zg6p54?si=ej_iKS-1js6TfI1z | weight
-02. | Sakshi | https://youtube.com/shorts/da_YgDU5J6g?si=2aP3Est1dMLjAvEI |
-03. | Shadab | https://youtu.be/riOkZ7TByF0?si=uBZm_AKVK9e6cUJH | 
-04. | Kunal | https://youtube.com/shorts/hBkEP5K8a_A?si=LGtHpXn9aK9KsT9F | 
-05. | Krishna | https://youtube.com/shorts/r41d-sTxHOk?si=i0xxh1ta25WtLX7w | 
+SL.NO|   NAME  |                      REFERENCE LINK                        | COMPONENTS 
+--   | --      |                           --                               | --
+01.  | Swati   |https://youtube.com/shorts/wpJY2Zg6p54?si=ej_iKS-1js6TfI1z  | weight
+02.  | Sakshi  | https://youtube.com/shorts/da_YgDU5J6g?si=2aP3Est1dMLjAvEI |
+03.  | Shadab  | https://youtu.be/riOkZ7TByF0?si=uBZm_AKVK9e6cUJH           | 
+04.  | Kunal   | https://youtube.com/shorts/hBkEP5K8a_A?si=LGtHpXn9aK9KsT9F | 
+05.  | Krishna | https://youtube.com/shorts/r41d-sTxHOk?si=i0xxh1ta25WtLX7w | 
 
 
 
