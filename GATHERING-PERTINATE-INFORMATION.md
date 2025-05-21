@@ -22,7 +22,12 @@ SL.NO|   NAME  |                      REFERENCE LINK                        | CO
 
 2.sensors:-  Ultrasonic sensors, LiDAR, and bumper sensors for obstacle detection and navigation.
 
-3.
+3.Height Adjustment Mechanism:- linear actuator, knob and screw, crank lift mechanism, scissor lift.
+
+4.Light Control System:- Ambient light, manual dimming, LED light strip, touch control.
+
+5.Power Management:- Basic power strip, AC supply, surge protector strip, battery backup.
+
 
 
 
