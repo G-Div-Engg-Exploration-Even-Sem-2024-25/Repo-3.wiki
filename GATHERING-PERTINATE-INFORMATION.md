@@ -28,6 +28,8 @@ SL.NO|   NAME  |                      REFERENCE LINK                        | CO
 
 5.Power Management:- Basic power strip, AC supply, surge protector strip, battery backup.
 
+6.Wireless Charging:- Inductive Charging Pad, USB Type-ports, Magsafe-like connector, Contactless power transfer.
+
 
 
 
