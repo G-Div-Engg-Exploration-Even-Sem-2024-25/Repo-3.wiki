@@ -8,3 +8,17 @@ Portability | 5
 Use of standard parts | 6
 Cost | 6
 
+
+
+
+Design 4
+--
+++
++
+++
+-
++ +
+41
+6
+35
+
