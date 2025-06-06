@@ -11,6 +11,12 @@ ESTABLISHING FUNCTION
 |7 | Security & Customization | Manufacturing & Cost Optimization|
 
 
+
+
+![image](https://github.com/user-attachments/assets/7b677aba-14f5-40d1-b0f6-50647e5df012)
+
+
+
 CONCEPT DISIGN
 
 |SI.No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4|
