@@ -21,3 +21,7 @@ Score(+) |  
 Score (-) |  
 Total |  
 
+
+DISIGN 1
+![image](https://github.com/user-attachments/assets/bfab7669-b8cb-4e7f-a9d9-f457bec61808)
+
