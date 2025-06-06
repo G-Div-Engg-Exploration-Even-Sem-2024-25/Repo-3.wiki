@@ -21,5 +21,5 @@ CONCEPT DISIGN
 |4 | power management | ac supply | surge proctector strip | basic power strip | battery backup|
 |5 | User Presence Detection | IR Sensor | Load sensor | IR sensor | -|
 |6 | Wireless charging | inductive charging pad | Magsafe-like connector | contactless power transfer | -|
-|7 |   |   |   |   |   |
+
 
