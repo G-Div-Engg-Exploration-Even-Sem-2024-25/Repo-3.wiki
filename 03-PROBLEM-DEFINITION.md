@@ -20,3 +20,10 @@ Column 1 | Questions | Answers | Objective | Function | Constraint
 19 |   |   |   |   |  
 20 |   |   |   |   |  
 
+Problem definition version 1.1:                                                                                                                                                                                                                         Design a portable study table that is user-friendly and operates automatically. It should be efficient and practical for all study needs.
+
+
+Problem definition version 1.2:                                                                                                                                                                                                                       Design a portable study table that is user-friendly and operates automatically. It should be efficient and practical for all study needs. The budget for the table should be between RS 4,000 and RS 5,000. It should be square-shaped, made of wood, and have a height of 1.5 feet. The table colour should be white, and it should weigh 5 kg. The dimensions of the table are 1.5 cubic feet.
+
+
+PROBLEM DEFINITION VERSION 1.3:                                                                                                                                                                                                               Design a portable study table that is user-friendly and operates automatically. It should be efficient and practical for all study needs. The budget for the table should be between RS 4,000 and RS 5,000. It should be square-shaped, made of wood, and have a height of 1.5 feet. The table colour should be white, and it should weigh 5 kg. The dimensions of the table are 1.5 cubic feet. The table must include a clear indication for study breaks, a designated pen and pencil holder, a power supply or charging point, and built-in LED lighting.
