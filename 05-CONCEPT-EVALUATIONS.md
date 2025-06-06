@@ -10,15 +10,14 @@ Cost | 6
 
 
 
-
-|Design 4|
-|--|
-|++|
-|+|
-|++|
-|-|
-|+ +|
-|41|
-|6|
-|35|
+| Design Objectives | Weights |
+-- | --
+Safety | 9
+Ease of use | 7
+Portability | 5
+Use of standard parts | 6
+Cost | 6
+Score(+) |  
+Score (-) |  
+Total |  
 
