@@ -25,3 +25,7 @@ Total |  
 DISIGN 1
 ![image](https://github.com/user-attachments/assets/bfab7669-b8cb-4e7f-a9d9-f457bec61808)
 
+DISIGN 2
+![image](https://github.com/user-attachments/assets/bedad0a0-6c0b-4fc9-8d1a-dbc77bd3089d)
+
+
