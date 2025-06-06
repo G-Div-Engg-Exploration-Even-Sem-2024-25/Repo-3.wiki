@@ -28,4 +28,9 @@ DISIGN 1
 DISIGN 2
 ![image](https://github.com/user-attachments/assets/bedad0a0-6c0b-4fc9-8d1a-dbc77bd3089d)
 
+DISIGN 3
+![image](https://github.com/user-attachments/assets/bce42135-49f6-40b1-ad45-6aa27a36c292)
+
+DISIGN 4
+![image](https://github.com/user-attachments/assets/3fb68e80-3846-47e2-95ac-3a214043b0e8)
 
