@@ -41,20 +41,20 @@ ACTIVITY 2.1
 
 Activity 2.2  : Subsystem List |   | Activity 3  : Interaction Details
 -- | -- | --
-SL. No. | Subsystem |   |   |   |   |   |   |  
-1 | Table Unit |   | Table unit | Abience Unit | Indicator |   |   |  
-2 | Abience Unit |   | Spatial | yes | No |   |   |  
-3 | Indicator |   | Data | No | yes |   |   |  
+SL. No. | Subsystem |   
+1 | Table Unit |   | Table unit | Abience Unit | Indicator |   
+2 | Abience Unit |   | Spatial | yes | No |   
+3 | Indicator |   | Data | No | yes | 
   |   |   | Material | - | - |   |   |  
   |   |   |   |   |   |   |   |  
   |   |   |   |   |   |   |   |  
-  |   |   | Abience Unit | Table unit | Indicator |   |   |  
-  |   |   | Spatial | yes | yes |   |   |  
-  |   |   | Data | - | yes |   |   |  
-  |   |   | Material | No | - |   |   |  
+  |   |   | Abience Unit | Table unit | Indicator |     
+  |   |   | Spatial | yes | yes |     
+  |   |   | Data | - | yes |    
+  |   |   | Material | No |  
   |   |   |   |   |   |   |   |  
-  |   |   | Indicator | Table Unit | Abience Unit |   |   |  
-  |   |   | Spatial | yes | yes |   |   |  
-  |   |   | Data | - | yes |   |   |  
-  |   |   | Material | yes | - |   |   |  
+  |   |   | Indicator | Table Unit | Abience Unit |   
+  |   |   | Spatial | yes | yes |   
+  |   |   | Data | - | yes |   
+  |   |   | Material | yes |   
 
