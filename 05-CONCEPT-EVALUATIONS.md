@@ -45,9 +45,7 @@ SL. No. | Subsystem |   
 1 | Table Unit |   | Table unit | Abience Unit | Indicator |   
 2 | Abience Unit |   | Spatial | yes | No |   
 3 | Indicator |   | Data | No | yes | 
-  |   |   | Material | - | - |   |   |  
-  |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |  
+  |   |   | Material | - | - |   |   | 
   |   |   | Abience Unit | Table unit | Indicator |     
   |   |   | Spatial | yes | yes |     
   |   |   | Data | - | yes |    
