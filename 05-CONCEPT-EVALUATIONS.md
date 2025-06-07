@@ -34,3 +34,5 @@ DISIGN 3
 DISIGN 4
 ![image](https://github.com/user-attachments/assets/3fb68e80-3846-47e2-95ac-3a214043b0e8)
 
+ACTIVITY 2.1
+![image](https://github.com/user-attachments/assets/faa72c3a-4068-4c83-825b-35b8f4f76d69)
