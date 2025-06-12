@@ -14,20 +14,11 @@ LINKAGE MECHANISM
 
 
 ![image](https://github.com/user-attachments/assets/66713b7c-8388-4467-94e7-36c42c50c594)
+
+MOTOR CLAMP
 ![image](https://github.com/user-attachments/assets/1d851781-1b82-4ee5-814e-c4577567e8d4)
 
-
-
-
-
-
-
-
-
-
-
-
-
+CIRCUIT DIAGRAM
 ![image](https://github.com/user-attachments/assets/ed245b9a-73b1-493d-97da-1ed20bf8028a)
 
 
