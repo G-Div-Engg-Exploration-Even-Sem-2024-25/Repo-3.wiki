@@ -18,29 +18,8 @@ LINKAGE MECHANISM
 MOTOR CLAMP
 ![image](https://github.com/user-attachments/assets/1d851781-1b82-4ee5-814e-c4577567e8d4)
 
-CIRCUIT DIAGRAM
+2D DIAGRAM
 ![image](https://github.com/user-attachments/assets/ed245b9a-73b1-493d-97da-1ed20bf8028a)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+CIRCUIT DIAGRAM
 ![image](https://github.com/user-attachments/assets/6e553add-1f10-4242-a00e-a185320910d7)
