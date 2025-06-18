@@ -21,5 +21,9 @@ MOTOR CLAMP
 2D DIAGRAM
 ![image](https://github.com/user-attachments/assets/ed245b9a-73b1-493d-97da-1ed20bf8028a)
 
+3D DAIGRAM
+![image](https://github.com/user-attachments/assets/e5635262-95be-43fd-bb55-0aa99ed4beae)
+
+
 CIRCUIT CONNECTION
 ![image](https://github.com/user-attachments/assets/6e553add-1f10-4242-a00e-a185320910d7)
