@@ -12,16 +12,6 @@ LINKAGE MECHANISM
 3D PRINTING BASE
 ![image](https://github.com/user-attachments/assets/7f5bc35e-c496-470e-aec9-4cf1121ec44e)
 
-![image](https://github.com/user-attachments/assets/b22a79de-aa08-4412-8ed1-341784f6d365)
-
-
-![image](https://github.com/user-attachments/assets/fd8717d4-377f-4fbe-a3ad-d55b83e01aae)
-
-![image](https://github.com/user-attachments/assets/1dcf4f36-f0c9-4aa9-b34f-2d543d2bf4fc)
-
-
-
-
 ![image](https://github.com/user-attachments/assets/66713b7c-8388-4467-94e7-36c42c50c594)
 
 MOTOR CLAMP
@@ -31,7 +21,14 @@ MOTOR CLAMP
 ![image](https://github.com/user-attachments/assets/ed245b9a-73b1-493d-97da-1ed20bf8028a)
 
 3D DAIGRAM
+
 ![image](https://github.com/user-attachments/assets/e5635262-95be-43fd-bb55-0aa99ed4beae)
+
+![image](https://github.com/user-attachments/assets/b22a79de-aa08-4412-8ed1-341784f6d365)
+
+![image](https://github.com/user-attachments/assets/fd8717d4-377f-4fbe-a3ad-d55b83e01aae)
+
+![image](https://github.com/user-attachments/assets/1dcf4f36-f0c9-4aa9-b34f-2d543d2bf4fc)
 
 
 CIRCUIT CONNECTION
