@@ -27,13 +27,16 @@
 ![image](https://github.com/user-attachments/assets/ed245b9a-73b1-493d-97da-1ed20bf8028a)
 
 **3D DAIGRAM**
-
+**OVERALL VIEW**
 ![image](https://github.com/user-attachments/assets/e5635262-95be-43fd-bb55-0aa99ed4beae)
 
+**SIDE VIEW**
 ![image](https://github.com/user-attachments/assets/b22a79de-aa08-4412-8ed1-341784f6d365)
 
+**BACK VIEW**
 ![image](https://github.com/user-attachments/assets/fd8717d4-377f-4fbe-a3ad-d55b83e01aae)
 
+**BOTTOM VIEW**
 ![image](https://github.com/user-attachments/assets/1dcf4f36-f0c9-4aa9-b34f-2d543d2bf4fc)
 
 
