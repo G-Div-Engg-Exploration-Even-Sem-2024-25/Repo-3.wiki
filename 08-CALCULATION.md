@@ -17,7 +17,7 @@ Sl. No. | Part Name / drawing | Person Responsible | Name of the material | Spec
 8 | top |shadab| fevikwick | - | 1 |  
 9 | base |kunal   | washers | 5mm | 4 |  
 10 | base | sakshi  | foam board | 500mm/300mm | 1 |  
-11 | base | swati  | dc motor clamp(U) | - | 1 |  
+11 | base | krishna  | dc motor clamp(U) | - | 1 |  
 12 |   |   |   |   |   |  
 13 |   |   |   |   |   |  
 14 |   |   |   |   |   |  
