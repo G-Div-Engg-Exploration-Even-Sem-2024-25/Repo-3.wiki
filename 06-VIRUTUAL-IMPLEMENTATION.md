@@ -31,6 +31,7 @@
 ![image](https://github.com/user-attachments/assets/e5635262-95be-43fd-bb55-0aa99ed4beae)
 
 **SIDE VIEW**
+
 ![image](https://github.com/user-attachments/assets/b22a79de-aa08-4412-8ed1-341784f6d365)
 
 **BACK VIEW**
