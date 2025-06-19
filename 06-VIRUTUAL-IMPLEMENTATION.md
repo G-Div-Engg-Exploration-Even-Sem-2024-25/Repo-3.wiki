@@ -12,10 +12,6 @@
 
 ![image](https://github.com/user-attachments/assets/abcac292-f2f9-4bc5-ad31-47e0ea9350a5)
 
-**FLOW CHART**
-
-![WhatsApp Image 2025-06-19 at 10 47 54_fac72a6a](https://github.com/user-attachments/assets/12f717e0-a82b-4791-8e18-bbca1647643e)
-
 **3D PRINTING BASE**
 
 ![image](https://github.com/user-attachments/assets/7f5bc35e-c496-470e-aec9-4cf1121ec44e)
@@ -45,6 +41,11 @@
 
 **BOTTOM VIEW**
 ![image](https://github.com/user-attachments/assets/1dcf4f36-f0c9-4aa9-b34f-2d543d2bf4fc)
+
+
+**FLOW CHART**
+
+![WhatsApp Image 2025-06-19 at 10 47 54_fac72a6a](https://github.com/user-attachments/assets/12f717e0-a82b-4791-8e18-bbca1647643e)
 
 
 **CIRCUIT CONNECTION**
