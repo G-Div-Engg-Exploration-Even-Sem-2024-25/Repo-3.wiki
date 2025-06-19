@@ -15,6 +15,7 @@ SPRINT 3
 https://github.com/user-attachments/assets/e409fabc-2d57-430f-9b2f-7bd1f46612fc
 
 
+BOM
 
 Sl. No. | Part Name / drawing | Person Responsible | Name of the material | Specification | Qty | Fabrication process if needed
 -- | -- | -- | -- | -- | -- | --
